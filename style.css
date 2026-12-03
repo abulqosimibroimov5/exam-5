@@ -76,3 +76,22 @@ color: grey;
 .salom15 h3{
     margin-top: -20px;
 }
+.salom18{
+    width: 1000px;
+    padding: 20px;
+    background-color: #252C2C;
+    margin-left: 150px;
+    margin-top: 200px;
+    display: flex;
+}
+.salom20{
+    margin-left: 30px;
+}
+.salom21{
+        padding: 15px 40px;
+    background-color: #FF9549;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+    margin-left: 30px;
+}
