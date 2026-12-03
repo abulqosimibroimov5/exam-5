@@ -1,0 +1,61 @@
+body{
+    color: white;
+    background-color: rgb(26, 25, 25);
+}
+header{
+    margin-left: 100px;
+    display: flex;
+}
+.salom1{
+    margin-left: 20px;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.salom1 p{
+    font-weight: 10px;
+    color: #FFFFFF;
+}
+.salom3{
+    margin-left: 200px;
+    display: flex;
+        justify-content: center;
+    align-items: center;
+}
+.salom4{
+    flex-direction: column;
+}
+.salom4 p{
+    margin-left: 70px;
+    margin-top: -20px;
+color: grey;
+}
+.salom5{
+    margin-top: 20px;
+    margin-left: 50px;
+    padding: 12px 40px;
+    background-color: #FF9549;
+    border-radius: 10px;
+    border: none;
+}
+.salom7{
+    display: flex;
+    justify-content: space-around;
+}
+.salom9{
+    width: 100%;
+}
+.salom10{
+    color: grey;
+}
+.salom11{
+    display: flex;
+}
+.salom13{
+    margin-top: 15px;
+}
+.salom14{
+    display: flex;
+    gap: 30px;
+}
