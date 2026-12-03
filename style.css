@@ -95,3 +95,91 @@ color: grey;
     margin-top: 20px;
     margin-left: 30px;
 }
+.salom22{
+    margin-top: 20px;
+    gap: 30px;
+    padding: 10px;
+    display: flex;
+}
+.salom23{
+    height: 150px;
+    width: 400px;
+    padding: 10px;
+    border: 1px solid white;
+    display: flex;
+}
+.salom24{
+    margin-top: 10px;
+}
+.salom25{
+    margin-left: 30px;
+}
+.salom24{
+    margin-left: 20px;
+}
+.salom26{
+    height: 150px;
+    width: 400px;
+    padding: 10px;
+    border: 1px solid white;
+    display: flex;
+}
+.salom27{
+    height: 150px;
+    width: 400px;
+    padding: 10px;
+    border: 1px solid white;
+    display: flex;
+}
+.salom28{
+    margin-top: 50px;
+    text-align: center;
+}
+.salom29{
+    background-color: #252C2C;
+    padding: 50px;
+    display: flex;
+}
+.salom36{
+    display: flex;
+    flex-direction: column;
+}
+.salom30{
+    margin-left: 100px;
+}
+.salom31{
+    color: #FF9549;
+}
+.salom32{
+    padding: 5px 10px;
+    background-color: #FF2B00;
+    border: none;
+    border-radius: 15px;
+    margin-top: -10px;
+    color: white;
+}
+.salom33{
+    margin-top: 20px;
+    background-color: #FF9549;
+    border: none;
+    padding: 10px 60px;
+    border-radius: 5px;
+}
+.salom34{
+    margin-top: 20px;
+    border: 1px solid white;
+    background-color: #252C2C;
+    color: white;
+    border: 1px solid orange;
+    padding: 10px 110px;
+    border-radius: 5px;
+}
+.salom35{
+    margin-top: 20px;
+    border: 1px solid white;
+    background-color: #252C2C;
+    color: white;
+    border: 1px solid orange;
+    padding: 10px 87px;
+    border-radius: 5px;
+}
