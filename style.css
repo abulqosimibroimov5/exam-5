@@ -192,3 +192,9 @@ color: grey;
 .salom44{
     text-align: center;
 }
+.salom50{
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+}
