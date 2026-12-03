@@ -3,7 +3,7 @@ body{
     background-color: rgb(26, 25, 25);
 }
 header{
-    margin-left: 100px;
+    margin-left: 150px;
     display: flex;
 }
 .salom1{
@@ -58,4 +58,21 @@ color: grey;
 .salom14{
     display: flex;
     gap: 30px;
+}
+.salom15{
+    margin-top: -400px;
+    margin-left: 150px;
+}
+.salom16{
+        margin-top: 20px;
+    padding: 12px 40px;
+    background-color: #FF9549;
+    border-radius: 10px;
+    border: none;
+}
+.salom17{
+    font-size: 50px;
+}
+.salom15 h3{
+    margin-top: -20px;
 }
