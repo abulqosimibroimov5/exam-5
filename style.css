@@ -183,3 +183,12 @@ color: grey;
     padding: 10px 87px;
     border-radius: 5px;
 }
+.salom42{
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.salom44{
+    text-align: center;
+}
