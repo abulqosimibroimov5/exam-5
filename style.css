@@ -325,25 +325,6 @@ body {
     flex-direction: column;
     gap: 9px;
 }
-
-.salom61 button,
-.salom65 button,
-.salom69 button {
-    height: 39px;
-    border: 1px solid #ff9142;
-    border-radius: 7px;
-    background: transparent;
-    color: white;
-    cursor: pointer;
-}
-
-.salom61 button:first-child,
-.salom65 button:first-child,
-.salom69 button:first-child {
-    background: #ff9142;
-    color: black;
-}
-
 .salom70 {
     display: block;
     margin: 30px auto;
@@ -352,4 +333,24 @@ body {
     border: 1px solid gray;
     color: white;
     border-radius: 7px;
+}
+.salom71{
+            height: 39px;
+    border: 1px solid #ff9142;
+    border-radius: 7px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    background-color: #181818;
+    border: 1px solid orange;
+}
+.salom72{
+        height: 39px;
+    border: 1px solid #ff9142;
+    border-radius: 7px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+        background: #ff9142;
+    color: black;
 }
